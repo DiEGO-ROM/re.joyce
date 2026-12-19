@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>re.joyce</title>
+<meta name="claude:search" content="Portafolio web de re.joyce, DJ de Kasa Kuro. Una sola página minimalista sobre papel claro con grano: portada, bio, tres sets para escuchar, géneros, fotos en vivo, rider técnico y booking. Press kit, EPK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Hanken+Grotesk:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#e9e9e6;--ink:#141414;--soft:#8b8b87;--line:#c9c9c5;--u:clamp(16px,2.2vw,32px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font:400 12px/1.5 "Courier Prime","Courier New",monospace;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.grain{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grain.l{z-index:51;opacity:.36;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--u);padding-inline:var(--u)}
+section{--pt:clamp(260px,50vh,600px);padding-top:var(--pt)}
+#sensitivity h1,#generos li,#sonido .big{font-family:"Hanken Grotesk",Helvetica,Arial,sans-serif}
+.n{color:var(--soft);font-variant-numeric:tabular-nums}
+.t{font-weight:700}
+.meta .n{font-size:22px;font-weight:700;color:var(--ink);line-height:1;margin-right:2px}
+.ph{overflow:hidden}
+.ph img{clip-path:inset(0 0 100% 0);transform:scale(1.14);transition:clip-path 1.5s cubic-bezier(.2,.7,.1,1),transform 2s cubic-bezier(.2,.7,.1,1)}
+.ph.in img{clip-path:inset(0);transform:none}
+.cap{margin-top:8px;color:var(--soft)}
+.tw i{font-style:normal;visibility:hidden}
+.tw i.on{visibility:visible}
+[data-par]{will-change:transform}
+@media (max-width:760px){section{--pt:clamp(120px,20vh,190px)}section .meta{grid-column:1/13}}
+</style>
+</head>
+<body>
+<div class="grain l" aria-hidden="true"></div>
+
+<style>
+.top{padding-top:var(--u)}
+.top .name{grid-column:1/4}
+.idx{grid-column:4/9;list-style:none}
+.idx li{display:grid;grid-template-columns:44px 1fr}
+.idx a:hover .t,.idx a:focus-visible .t{text-decoration:underline;text-underline-offset:3px}
+.top .mail{grid-column:10/13;text-align:right}
+@media (max-width:760px){.top .name,.idx,.top .mail{grid-column:1/13;text-align:left}.idx{margin:24px 0}}
+</style>
+<header class="g top">
+  <p class="name t">(re.joyce)</p>
+  <ol class="idx">
+    <li><span class="n">08</span><a href="#sensitivity"><span class="t">sensitivity</span></a></li>
+    <li><span class="n">06</span><a href="#who"><span class="t">WHO IM I?</span></a></li>
+    <li><span class="n">86</span><a href="#sonido"><span class="t">el sonido</span></a></li>
+    <li><span class="n">68</span><a href="#generos"><span class="t">(caos) (calma)</span></a></li>
+    <li><span class="n">88</span><a href="#vivo"><span class="t">conexión * introspección * movimiento</span></a></li>
+    <li><span class="n">66</span><a href="#rider"><span class="t">rider técnico</span></a></li>
+    <li><span class="n">86.8</span><a href="#kasa-kuro"><span class="t">kasa kuro</span></a></li>
+  </ol>
+  <p class="mail"><a href="#kasa-kuro">booking</a></p>
+</header>
+
+<style>
+#sensitivity{--pt:clamp(70px,12vh,140px)}
+#sensitivity h1{grid-column:1/8;font-weight:300;font-size:clamp(56px,13.5vw,220px);line-height:.86;letter-spacing:-.045em;margin-left:-.04em}
+#sensitivity .ph{grid-column:8/13;grid-row:1/3}
+#sensitivity .meta{grid-column:1/3;align-self:end}
+#sensitivity .tag{grid-column:3/7;align-self:end;font-size:13px;line-height:1.5;text-align:justify}
+@media (max-width:760px){#sensitivity h1{font-size:26vw}#sensitivity h1,#sensitivity .ph,#sensitivity .meta,#sensitivity .tag{grid-column:1/13;grid-row:auto}#sensitivity .ph{margin:32px 0 32px 25%}#sensitivity .tag{margin-top:8px}}
+</style>
+<section id="sensitivity" class="g">
+  <h1>(re.joyce)</h1>
+  <figure class="ph"><img src="img/portada.jpg" alt="re.joyce de noche entre plantas, en blanco y negro, con las manos bajo la barbilla" width="1080" height="1240"></figure>
+  <p class="meta"><span class="n">08</span> — <span class="t">sensitivity</span></p>
+  <p class="tag">Entre el eco de lo perdido, la vibración del presente y la vulnerabilidad: un puente entre la melancolía, el movimiento y la conexión.</p>
+</section>
+
+<style>
+#who .meta{grid-column:1/3;grid-row:1}
+#who .ph{grid-column:1/3;grid-row:2;margin-top:clamp(32px,6vh,72px)}
+#who .bio{grid-column:4/10;grid-row:1/3;font-size:13px;line-height:1.6;text-align:justify;hyphens:auto}
+@media (max-width:760px){#who .meta{grid-column:1/13;grid-row:auto}#who .ph{grid-column:1/8;grid-row:auto;margin:24px 0 44px}#who .bio{grid-column:1/13;grid-row:auto}}
+</style>
+<section id="who" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">06</span> — <span class="t">WHO IM I?</span></h2>
+  <figure class="ph"><img src="img/coche.jpg" alt="re.joyce vista a través del parabrisas de un coche" width="1932" height="2576"></figure>
+  <div class="bio">
+    <p>Originaria de la Ciudad de México. DJ y percusionista. Experimenta a través de las emociones, la sensibilidad y el diseño aplicado. Joyce propone una exploración sonora que habita entre lo emocional, lo frágil y lo sensorial. Su música transita entre texturas y vulnerabilidad, donde la fragilidad se convierte en poder y el sonido se manifiesta como materia viva. Su propuesta fusiona bass, breaks, ambient, deep house y minimal, construyendo viajes sonoros que oscilan entre el caos y la calma. Cada set se transforma en un espacio de conexión, introspección y movimiento, una experiencia que invita a sentir el sonido más allá de lo auditivo.</p>
+  </div>
+</section>
+
+<style>
+#sonido .meta{grid-column:1/3}
+#sonido .big{grid-column:2/6;grid-row:1;align-self:start;font-weight:300;font-size:clamp(180px,34vw,560px);line-height:.8;margin-top:clamp(200px,30vw,440px);letter-spacing:-.04em}
+#sonido .meta,#sonido .sets{grid-row:1}
+@media (max-width:760px){#sonido .meta,#sonido .sets,#sonido .big{grid-row:auto}#sonido .big{grid-column:1/13;font-size:44vw;margin:28px 0 36px;text-align:right}}
+.sets{grid-column:7/13;list-style:none}
+.set{display:grid;grid-template-columns:repeat(6,1fr);column-gap:var(--u);align-items:end;padding:calc(var(--u)*.75) 0;border-top:1px solid var(--line)}
+.set:last-child{border-bottom:1px solid var(--line)}
+.set .ph{grid-column:1/2}
+.set .ph img{aspect-ratio:3/4;object-fit:cover}
+.set .num{grid-column:2/3}
+.set .ttl{grid-column:3/5;font-size:13px;line-height:1.3}
+.set .ctl{grid-column:5/7;display:flex;justify-content:space-between;gap:12px}
+.set .bar{grid-column:2/7;height:13px;margin-top:10px;position:relative;cursor:pointer}
+.set .bar::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--line)}
+.set .bar i{position:absolute;left:0;top:6px;height:1px;width:0;background:var(--ink)}
+.set .bar i::after{content:"";position:absolute;right:-3px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--ink);opacity:0}
+.set.on .bar i::after{opacity:1}
+@media (max-width:760px){#sonido .meta,.sets{grid-column:1/13}.sets{margin-top:24px}.set .ph{grid-column:1/3;grid-row:1/4;align-self:start}.set .num,.set .ttl,.set .ctl{grid-column:3/7}.set .ctl{margin-top:8px}.set .bar{grid-column:1/7}}
+</style>
+<section id="sonido" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">86</span> — <span class="t">el sonido</span></h2>
+  <p class="big" aria-hidden="true">8</p>
+  <ol class="sets">
+    <li class="set" data-src="audio/use-me.mp3" data-len="930">
+      <figure class="ph"><img src="img/cover-rojo.jpg" alt="portada de use me: una sala iluminada en rojo" width="1932" height="2576"></figure>
+      <p class="num n">8.6</p>
+      <p class="ttl">use me</p>
+      <p class="ctl"><button type="button" aria-label="reproducir use me">( play )</button><span class="n time">00:00 / 15:30</span></p>
+      <div class="bar" role="slider" tabindex="0" aria-label="posición de use me" aria-valuemin="0" aria-valuemax="930" aria-valuenow="0"><i></i></div>
+    </li>
+    <li class="set" data-src="audio/stop-expecting-the-right-time.mp3" data-len="900">
+      <figure class="ph"><img src="img/cover-luz.jpg" alt="portada de stop expecting the right time: un círculo de luz desenfocado" width="1932" height="2576"></figure>
+      <p class="num n">6.8</p>
+      <p class="ttl">stop expecting the right time</p>
+      <p class="ctl"><button type="button" aria-label="reproducir stop expecting the right time">( play )</button><span class="n time">00:00 / 15:00</span></p>
+      <div class="bar" role="slider" tabindex="0" aria-label="posición de stop expecting the right time" aria-valuemin="0" aria-valuemax="900" aria-valuenow="0"><i></i></div>
+    </li>
+    <li class="set" data-src="audio/melancholia.mp3" data-len="1479">
+      <figure class="ph"><img src="img/cover-manzanillo.jpg" alt="portada de melancholia: una figura en la playa, manzanillo 2026" width="1080" height="1440"></figure>
+      <p class="num n">8.8</p>
+      <p class="ttl">melancholia</p>
+      <p class="ctl"><button type="button" aria-label="reproducir melancholia">( play )</button><span class="n time">00:00 / 24:39</span></p>
+      <div class="bar" role="slider" tabindex="0" aria-label="posición de melancholia" aria-valuemin="0" aria-valuemax="1479" aria-valuenow="0"><i></i></div>
+    </li>
+  </ol>
+</section>
+
+<style>
+#generos .meta{grid-column:1/4}
+#generos ul{grid-column:1/13;list-style:none;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--u);row-gap:clamp(28px,6vh,72px);margin-top:clamp(40px,8vh,96px)}
+#generos li{font-size:clamp(26px,4.6vw,72px);font-weight:300;letter-spacing:-.03em;line-height:1}
+#generos li:nth-child(1){grid-column:3/8}
+#generos li:nth-child(2){grid-column:8/13}
+#generos li:nth-child(3){grid-column:1/6}
+#generos li:nth-child(4){grid-column:6/10}
+#generos li:nth-child(5){grid-column:10/13}
+#generos li sup{font-family:"Courier Prime",monospace;font-size:12px;letter-spacing:0;color:var(--soft);vertical-align:top;margin-left:6px;font-weight:400}
+@media (max-width:760px){#generos .meta{grid-column:1/13}#generos li:nth-child(n){grid-column:1/13}#generos li:nth-child(even){padding-left:25%}}
+</style>
+<section id="generos" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">68</span> — <span class="t">(caos) (calma)</span></h2>
+  <ul>
+    <li>minimal<sup>(8)</sup></li>
+    <li>deep house<sup>(6)</sup></li>
+    <li>ambient<sup>(86)</sup></li>
+    <li>breaks<sup>(68)</sup></li>
+    <li>bass<sup>(88)</sup></li>
+  </ul>
+</section>
+
+<style>
+#vivo .meta{grid-column:1/7}
+#vivo .ls{grid-column:10/13;list-style:none;font-size:13px}
+#vivo .ls .n{display:block;font-size:12px;margin-bottom:10px}
+#vivo .ls{transform:rotate(-1.2deg);transform-origin:left top}
+#vivo .strip{grid-column:1/13;min-width:0;display:flex;align-items:flex-end;gap:var(--u);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:clamp(80px,16vh,200px) calc(var(--u)*-1) 0;padding-inline:var(--u);scroll-padding-inline:var(--u)}
+#vivo .strip::-webkit-scrollbar{display:none}
+#vivo .strip figure{flex:none;scroll-snap-align:start}
+#vivo .strip img{width:auto;max-width:none;height:clamp(240px,46vh,500px)}
+#vivo .strip .sm img{height:clamp(150px,28vh,300px)}
+#vivo .nav{grid-column:1/13;display:flex;gap:18px;margin-top:28px}
+@media (max-width:760px){#vivo .meta,#vivo .ls{grid-column:1/13}#vivo .ls{margin-top:28px}#vivo .strip img{height:clamp(200px,38vh,320px)}#vivo .strip .sm img{height:clamp(130px,24vh,200px)}}
+</style>
+<section id="vivo" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">88</span> — <span class="t">conexión * introspección * movimiento</span></h2>
+  <ul class="ls">
+    <li class="n">(place.s)</li>
+    <li>Aura</li>
+    <li>Duna</li>
+    <li>Hart</li>
+    <li>La Fábrica</li>
+    <li>Café 118</li>
+    <li>Yague</li>
+    <li>Fosters Records</li>
+    <li>Sociedad Danzante</li>
+    <li>Kasa Kuro</li>
+    <li>Xola Azul</li>
+    <li>Refugio</li>
+    <li>Kinder</li>
+    <li>Somnus</li>
+    <li>El Colibrí</li>
+    <li>Inédito</li>
+    <li>Código Techno Club</li>
+    <li>Crunchybar</li>
+    <li>Ambitto Dept.</li>
+  </ul>
+  <div class="strip" tabindex="0" role="group" aria-label="fotos, se recorren hacia los lados">
+    <figure><div class="ph"><img src="img/silueta.jpg" alt="silueta desenfocada en la cabina, con la sala en rojo" width="2576" height="1717"></div><figcaption class="cap">(8)</figcaption></figure>
+    <figure><div class="ph"><img src="img/tocando.jpg" alt="re.joyce tocando a la luz de las velas, con gente bailando detrás" width="2576" height="1717"></div><figcaption class="cap">(6)</figcaption></figure>
+    <figure><div class="ph"><img src="img/cdj.jpg" alt="un cdj iluminado en rojo" width="1717" height="2576"></div><figcaption class="cap">(86)</figcaption></figure>
+    <figure><div class="ph"><img src="img/rojo.jpg" alt="re.joyce en la cabina, desenfocada entre luz roja y láser" width="2576" height="1717"></div><figcaption class="cap">(68)</figcaption></figure>
+    <figure><div class="ph"><img src="img/booth.jpg" alt="re.joyce en la cabina bajo una luz naranja" width="2576" height="1717"></div><figcaption class="cap">(88)</figcaption></figure>
+    <figure><div class="ph"><img src="img/luces.jpg" alt="luces cálidas desenfocadas" width="2048" height="1365"></div><figcaption class="cap">(66)</figcaption></figure>
+    <figure><div class="ph"><img src="img/laser.jpg" alt="sala en rojo con un láser sobre la cabina" width="2576" height="1717"></div><figcaption class="cap">(868)</figcaption></figure>
+    <figure class="sm"><div class="ph"><img src="img/azul.jpg" alt="re.joyce en la cabina, en penumbra azul" width="1400" height="1164"></div><figcaption class="cap">(686)</figcaption></figure>
+  </div>
+  <p class="nav"><button type="button" data-d="-1" aria-label="fotos anteriores">( &larr; )</button><button type="button" data-d="1" aria-label="fotos siguientes">( &rarr; )</button></p>
+</section>
+
+<style>
+#rider .meta{grid-column:1/3}
+#rider .col{grid-column:span 3;list-style:none;font-size:13px}
+#rider .col:first-of-type{grid-column:7/10}
+#rider .col .n{display:block;font-size:12px;margin-bottom:10px}
+#rider .col:last-of-type{transform:rotate(1deg);transform-origin:left top}
+@media (max-width:760px){#rider .meta,#rider .col:nth-of-type(n){grid-column:1/13}#rider .col{margin-top:28px}}
+</style>
+<section id="rider" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">66</span> — <span class="t">rider técnico</span></h2>
+  <ul class="col">
+    <li class="n">rider técnico</li>
+    <li>4x CDJ 2000 - 3000</li>
+    <li>Pioneer DJM 900</li>
+    <li>Pioneer DJM V10</li>
+    <li>RMX 1000</li>
+    <li>Xone 92</li>
+  </ul>
+  <ul class="col">
+    <li class="n">viáticos</li>
+    <li>transporte</li>
+    <li>estancia</li>
+    <li>alimentos (sin lácteos)</li>
+  </ul>
+</section>
+
+<style>
+#kasa-kuro{padding-bottom:var(--u)}
+#kasa-kuro .meta{grid-column:1/3}
+#kasa-kuro .ph{grid-column:3/7}
+#kasa-kuro .ct{grid-column:8/13;align-self:end;font-size:13px;line-height:1.5}
+#kasa-kuro .ct .n{display:block;font-size:12px;margin-top:18px}
+#kasa-kuro .ct a{border-bottom:1px solid var(--line)}
+#kasa-kuro .ct a:hover{border-color:var(--ink)}
+.end{grid-column:1/13;display:flex;justify-content:space-between;margin-top:clamp(120px,22vh,260px);color:var(--soft)}
+@media (max-width:760px){#kasa-kuro .meta,#kasa-kuro .ct{grid-column:1/13}#kasa-kuro .ph{grid-column:1/10;margin:24px 0 36px}#kasa-kuro .ct{overflow-wrap:anywhere}}
+</style>
+<section id="kasa-kuro" class="g">
+  <h2 class="meta" style="font-size:inherit;font-weight:400"><span class="n">86.8</span> — <span class="t">kasa kuro</span></h2>
+  <figure class="ph"><img src="img/kasa-kuro.jpg" alt="logo de kasa kuro en una caja de luz morada" width="2048" height="1365"></figure>
+  <p class="ct">
+    <span class="n" style="margin-top:0">booking</span>
+    <a href="mailto:kasa.kuro.bk@gmail.com">kasa.kuro.bk@gmail.com</a>
+    <span class="n">instagram</span>
+    <a href="https://www.instagram.com/re.joyc.e/" target="_blank" rel="noopener">@re.joyc.e</a>
+  </p>
+  <p class="end"><span>(re.joyce)</span><span>8 / 6</span></p>
+</section>
+
+<script>
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// maquina de escribir para titulos, etiquetas y numeros: las letras ya ocupan su lugar y se van mostrando
+const typed = [];
+if (!calm) {
+  document.querySelectorAll('#sensitivity h1,.top .name,.top .mail,.idx li>*,.meta,.set .num,.set .ttl,#generos li,.cap,.ls .n,#rider .col .n,.ct .n,.end span,#sonido .big').forEach(el => {
+    const chars = [];
+    const walk = node => [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        [...n.textContent].forEach(c => {
+          if (c.trim() === '') { frag.appendChild(document.createTextNode(c)); return; }
+          const i = document.createElement('i'); i.textContent = c; frag.appendChild(i); chars.push(i);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+    walk(el);
+    el.classList.add('tw');
+    typed.push({ el, chars, done: false });
+  });
+}
+const type = o => {
+  o.done = true;
+  const step = Math.max(14, Math.min(60, 900 / o.chars.length));
+  o.chars.forEach((c, n) => setTimeout(() => c.classList.add('on'), n * step));
+};
+
+// todo se activa al entrar en pantalla: las fotos se descubren como cortina y los textos se escriben
+const photos = [...document.querySelectorAll('.ph')];
+const seen = el => {
+  const r = el.getBoundingClientRect();
+  return r.bottom > 0 && r.top < innerHeight * .96 && r.right > 0 && r.left < innerWidth;
+};
+const check = () => {
+  photos.forEach(p => { if (!p.classList.contains('in') && seen(p)) p.classList.add('in'); });
+  typed.forEach(o => { if (!o.done && seen(o.el)) type(o); });
+};
+addEventListener('scroll', check, { passive: true });
+addEventListener('resize', check);
+addEventListener('load', check);
+document.querySelector('.strip').addEventListener('scroll', check, { passive: true });
+setInterval(check, 500);
+check();
+
+// scroll: cada pieza se mueve a su propio ritmo, con inercia para que se sienta fluido
+if (!calm) {
+  const small = matchMedia('(max-width: 760px)').matches;
+  const k = small ? 0 : 1;
+  const par = [];
+  const add = (sel, y, x = 0) => document.querySelectorAll(sel).forEach((el, n) => {
+    el.setAttribute('data-par', '');
+    par.push({ el, sec: el.closest('section'), y: y * k, x: small ? 0 : (typeof x === 'function' ? x(n) : x), cx: 0, cy: 0, first: true });
+  });
+  add('#sensitivity h1', -.10);
+  add('#sensitivity .ph', .07);
+  add('#who .ph', -.08);
+  add('#sonido .big', -.16);
+  add('#generos li', 0, n => (n % 2 ? .07 : -.07));
+  add('#kasa-kuro .ph', .06);
+  const loop = () => {
+    const mid = innerHeight / 2;
+    par.forEach(o => {
+      const r = o.sec.getBoundingClientRect();
+      if (r.bottom < -innerHeight || r.top > innerHeight * 2) return;
+      const d = r.top + r.height / 2 - mid;
+      const tx = d * o.x, ty = d * o.y;
+      if (o.first) { o.cx = tx; o.cy = ty; o.first = false; }
+      o.cx += (tx - o.cx) * .075; o.cy += (ty - o.cy) * .075;
+      o.el.style.transform = 'translate3d(' + o.cx.toFixed(2) + 'px,' + o.cy.toFixed(2) + 'px,0)';
+    });
+    requestAnimationFrame(loop);
+  };
+  if (!small) requestAnimationFrame(loop);
+}
+
+// tira de fotos: botones y flechas del teclado
+const strip = document.querySelector('.strip');
+const move = d => strip.scrollBy({ left: d * strip.clientWidth * .7, behavior: 'smooth' });
+document.querySelectorAll('.nav button').forEach(b => b.addEventListener('click', () => move(+b.dataset.d)));
+strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); move(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); move(-1); } });
+
+// reproductor: un set a la vez
+const fmt = s => { s = Math.max(0, Math.floor(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+const sets = [...document.querySelectorAll('.set')].map(el => {
+  const len = +el.dataset.len, btn = el.querySelector('button'), time = el.querySelector('.time'),
+        bar = el.querySelector('.bar'), fill = bar.querySelector('i');
+  let audio = null;
+  const s = { el, pause() { audio && audio.pause(); } };
+  const draw = () => {
+    const t = audio ? audio.currentTime : 0;
+    fill.style.width = (t / len * 100) + '%';
+    time.textContent = fmt(t) + ' / ' + fmt(len);
+    bar.setAttribute('aria-valuenow', Math.floor(t));
+  };
+  const get = () => {
+    if (audio) return audio;
+    audio = new Audio(el.dataset.src);
+    audio.preload = 'metadata';
+    audio.addEventListener('timeupdate', draw);
+    audio.addEventListener('play', () => { el.classList.add('on'); btn.textContent = '( pausa )'; });
+    audio.addEventListener('pause', () => { btn.textContent = '( play )'; });
+    audio.addEventListener('ended', () => { audio.currentTime = 0; draw(); });
+    audio.addEventListener('error', () => { btn.textContent = '( no carga )'; });
+    return audio;
+  };
+  btn.addEventListener('click', () => {
+    const a = get();
+    if (a.paused) { sets.forEach(o => o !== s && o.pause()); a.play().catch(() => { btn.textContent = '( no carga )'; }); }
+    else a.pause();
+  });
+  const seek = t => { const a = get(); a.currentTime = Math.min(len - 1, Math.max(0, t)); el.classList.add('on'); draw(); };
+  bar.addEventListener('click', e => { const r = bar.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * len); });
+  bar.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') seek((audio ? audio.currentTime : 0) + 15);
+    if (e.key === 'ArrowLeft') seek((audio ? audio.currentTime : 0) - 15);
+  });
+  return s;
+});
+</script>
+</body>
+</html>
